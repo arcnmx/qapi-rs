@@ -20,6 +20,9 @@ maintenance = { status = "passively-maintained" }
 [build-dependencies]
 qapi-codegen = { version = "0.11.1", path = "../codegen" }
 
+[features]
+deprecated = []
+
 [dependencies]
 serde = { version = "^1.0.27", features = [ "derive" ] }
 qapi-spec = { version = "0.3", path = "../spec" }
